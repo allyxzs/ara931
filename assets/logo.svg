@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <title>Logo do ARA 931 · Planejamento de Longo Prazo: montanha nevada com trilha em zigue-zague, barraca de acampamento-base e bandeirinha vermelha no cume, sobre pergaminho</title>
+  <circle cx="120" cy="120" r="114" fill="#f3e9d2"/>
+  <circle cx="120" cy="120" r="114" fill="none" stroke="#8a6a3b" stroke-width="3"/>
+  <circle cx="120" cy="120" r="102" fill="none" stroke="#8a6a3b" stroke-width="1"/>
+  <ellipse cx="152" cy="86" rx="72" ry="40" fill="none" stroke="#b49b6d" stroke-width="1" stroke-dasharray="5 4" opacity="0.7"/>
+  <ellipse cx="152" cy="86" rx="44" ry="24" fill="none" stroke="#b49b6d" stroke-width="1" stroke-dasharray="5 4" opacity="0.7"/>
+  <polygon points="52,196 152,58 208,196" fill="#a8b39a"/>
+  <polygon points="152,58 208,196 168,196" fill="#8b9a7d"/>
+  <polygon points="152,58 136,84 146,79 154,90 162,78 172,86" fill="#fbf7ec"/>
+  <polygon points="24,196 88,118 138,196" fill="#bcc7a8" opacity="0.85"/>
+  <polyline points="40,192 78,176 58,158 98,146 82,128 122,116 112,98 146,80" fill="none" stroke="#7a4a21" stroke-width="3" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <g fill="#3d5a3a">
+    <polygon points="58,196 50,214 66,214"/>
+    <polygon points="196,188 189,204 203,204"/>
+    <polygon points="104,182 97,198 111,198"/>
+  </g>
+  <g>
+    <polygon points="26,196 42,178 58,196" fill="#c96f2e" stroke="#7a3f14" stroke-width="1.5"/>
+    <polygon points="36,196 42,186 48,196" fill="#5e2f0e"/>
+  </g>
+  <g>
+    <line x1="122" y1="116" x2="122" y2="98" stroke="#4a3520" stroke-width="2"/>
+    <polygon points="122,98 136,102 122,106" fill="#1f6f6b"/>
+    <line x1="82" y1="128" x2="82" y2="110" stroke="#4a3520" stroke-width="2"/>
+    <polygon points="82,110 96,114 82,118" fill="#1f6f6b"/>
+  </g>
+  <g>
+    <line x1="152" y1="62" x2="152" y2="34" stroke="#4a3520" stroke-width="2.5"/>
+    <polygon points="152,34 176,41 152,48" fill="#b3312a"/>
+  </g>
+</svg>
