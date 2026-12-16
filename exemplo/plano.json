@@ -1,0 +1,128 @@
+{
+  "inicio": "2027-01",
+  "marcos": [
+    {
+      "acampamento": "Acampamento-base",
+      "curto": "Reserva",
+      "depende_de": [],
+      "duracao_meses": 12,
+      "id": "poupanca",
+      "nome": "Formar a reserva inicial",
+      "otimista_meses": 10,
+      "pessimista_meses": 15
+    },
+    {
+      "acampamento": "",
+      "curto": "Curso",
+      "depende_de": [],
+      "duracao_meses": 9,
+      "id": "curso",
+      "nome": "Curso de panificação artesanal",
+      "otimista_meses": 8,
+      "pessimista_meses": 11
+    },
+    {
+      "acampamento": "",
+      "curto": "Plano",
+      "depende_de": [
+        "curso"
+      ],
+      "duracao_meses": 4,
+      "id": "plano",
+      "nome": "Plano de negócio e custos",
+      "otimista_meses": 3,
+      "pessimista_meses": 6
+    },
+    {
+      "acampamento": "Acampamento I",
+      "curto": "Ponto",
+      "depende_de": [
+        "poupanca",
+        "plano"
+      ],
+      "duracao_meses": 3,
+      "id": "local",
+      "nome": "Escolher e alugar o ponto",
+      "otimista_meses": 2,
+      "pessimista_meses": 5
+    },
+    {
+      "acampamento": "",
+      "curto": "Reforma",
+      "depende_de": [
+        "local"
+      ],
+      "duracao_meses": 6,
+      "id": "reforma",
+      "nome": "Reforma e forno a lenha",
+      "otimista_meses": 5,
+      "pessimista_meses": 9
+    },
+    {
+      "acampamento": "",
+      "curto": "Equipamentos",
+      "depende_de": [
+        "local"
+      ],
+      "duracao_meses": 4,
+      "id": "equipamentos",
+      "nome": "Comprar equipamentos",
+      "otimista_meses": 3,
+      "pessimista_meses": 6
+    },
+    {
+      "acampamento": "",
+      "curto": "Licenças",
+      "depende_de": [
+        "local"
+      ],
+      "duracao_meses": 5,
+      "id": "licencas",
+      "nome": "Licenças e alvarás",
+      "otimista_meses": 4,
+      "pessimista_meses": 8
+    },
+    {
+      "acampamento": "",
+      "curto": "Cardápio",
+      "depende_de": [
+        "curso",
+        "equipamentos"
+      ],
+      "duracao_meses": 2,
+      "id": "cardapio",
+      "nome": "Testar o cardápio com clientes",
+      "otimista_meses": 2,
+      "pessimista_meses": 3
+    },
+    {
+      "acampamento": "Acampamento II",
+      "curto": "Equipe",
+      "depende_de": [
+        "reforma",
+        "equipamentos"
+      ],
+      "duracao_meses": 3,
+      "id": "equipe",
+      "nome": "Contratar e treinar a equipe",
+      "otimista_meses": 2,
+      "pessimista_meses": 4
+    },
+    {
+      "acampamento": "Cume",
+      "curto": "Abertura",
+      "depende_de": [
+        "equipe",
+        "licencas",
+        "cardapio"
+      ],
+      "duracao_meses": 1,
+      "id": "abertura",
+      "nome": "Inauguração da padaria",
+      "otimista_meses": 1,
+      "pessimista_meses": 2
+    }
+  ],
+  "meta": "Abrir uma padaria artesanal própria, com forno a lenha e cardápio testado",
+  "nome": "Expedição Padaria da Serra"
+}
