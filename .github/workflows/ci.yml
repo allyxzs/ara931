@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Compilar release e conferir o mapa byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara931
+          ./bin/ara931 demo
+          ./bin/ara931 planejar exemplo/plano.json
+          ./bin/ara931 replanejar equipamentos 2
+          ./bin/ara931 replanejar poupanca 3
+          ./bin/ara931 cenarios
+          ./bin/ara931 grafico /tmp/grafico-931.svg
+          diff assets/grafico.svg /tmp/grafico-931.svg
